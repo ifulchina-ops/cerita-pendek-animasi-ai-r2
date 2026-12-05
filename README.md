@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/ifulchina-ops/cerita-pendek-animasi-ai-r2/rank.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
 [![reward](https://make.fun/badge/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6/ifulchina-ops/cerita-pendek-animasi-ai-r2/reward.svg)](https://make.fun/bounty/u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6?utm_source=github&utm_medium=readme&utm_campaign=u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6)
 
-"Warna yang Pulang" — a short Indonesian story built for AI animation: a girl repaints her grey village color by color, and every color she gives the village is taken from her own body, until the villagers paint her back. The program writes the story (1..1000 characters) to `/output/entry.txt`.
+"Wajah di Balik Layar" — a short Indonesian story built for AI animation: a hundred-year-old shadow puppet trains itself to turn around and see the dalang's face, and finds a nine-year-old boy carrying his grandfather's voice. The program writes the story (1..1000 characters) to `/output/entry.txt`.
 
 ## Run it
 
